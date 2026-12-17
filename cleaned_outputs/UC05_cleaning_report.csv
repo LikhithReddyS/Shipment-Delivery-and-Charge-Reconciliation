@@ -1,0 +1,12 @@
+metric,value
+Original rows,200000
+Rows after removing exact duplicates,192000
+Clean conflict-free analysis rows,180961
+Quarantined conflicting rows,3990
+Invalid weight and charge rows,9126
+Missing carrier IDs,2893
+Missing currency values,1143
+Missing dispatch timestamps,2821
+Missing promised timestamps,0
+Missing delivered timestamps,41097
+Delivered-status records missing delivery time,0

@@ -1,0 +1,7 @@
+measure,value
+Delivered status candidate shipments,142351.0
+Delivered shipments with valid promised and delivered timestamps,142350.0
+On-time delivered shipments,88689.0
+Late delivered shipments,53661.0
+Delivered status shipments not evaluable,1.0
+On-time delivery rate (%),62.3

@@ -1,0 +1,17 @@
+,missing_rows,missing_percent
+record_id,0,0.0
+shipment_id,0,0.0
+contract_id,0,0.0
+carrier_id,2656,1.33
+service_code,0,0.0
+zone,0,0.0
+dispatch_at,0,0.0
+promised_at,0,0.0
+delivered_at,42803,21.4
+shipment_status,0,0.0
+weight_kg,2252,1.13
+charged_amount,1151,0.58
+currency,1188,0.59
+origin_hub,0,0.0
+destination_hub,0,0.0
+delivery_note,2254,1.13

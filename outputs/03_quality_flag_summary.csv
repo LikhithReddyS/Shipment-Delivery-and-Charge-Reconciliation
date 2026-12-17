@@ -1,0 +1,12 @@
+,flagged_rows,percent_of_raw_rows
+flag_missing_delivery_date,47401,23.7
+flag_missing_dispatch_date,4460,2.23
+flag_missing_carrier_id,3025,1.51
+flag_unparseable_charge,2390,1.2
+flag_unparseable_weight,1441,0.72
+flag_missing_currency,1188,0.59
+flag_nonpositive_weight,1138,0.57
+flag_missing_contract_id,0,0.0
+flag_missing_shipment_id,0,0.0
+flag_missing_promised_date,0,0.0
+flag_negative_charge,0,0.0

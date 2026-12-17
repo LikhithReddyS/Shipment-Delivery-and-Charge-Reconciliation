@@ -1,0 +1,5 @@
+category,row_count
+Extra exact duplicate rows,8000
+Rows held due to repeated/conflicting shipment IDs,3990
+Unique shipment candidates retained for analysis,188010
+Total input rows,200000

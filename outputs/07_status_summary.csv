@@ -1,0 +1,6 @@
+,shipment_status,shipment_count,percent_of_candidates
+0,DELIVERED,142351,75.71
+1,IN_TRANSIT,22631,12.04
+2,RETURNED,10846,5.77
+3,CANCELLED,10806,5.75
+4,UNKNOWN,1376,0.73

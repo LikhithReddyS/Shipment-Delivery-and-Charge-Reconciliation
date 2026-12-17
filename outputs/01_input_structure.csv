@@ -1,0 +1,17 @@
+,data_type,missing_rows,missing_percent,unique_non_null
+record_id,str,0,0.0,192000
+shipment_id,str,0,0.0,190000
+contract_id,str,0,0.0,82
+carrier_id,str,2656,1.33,12
+service_code,str,0,0.0,2
+zone,int64,0,0.0,4
+dispatch_at,str,0,0.0,92358
+promised_at,str,0,0.0,94228
+delivered_at,str,42803,21.4,149236
+shipment_status,str,0,0.0,13
+weight_kg,str,2252,1.13,38706
+charged_amount,str,1151,0.58,56781
+currency,str,1188,0.59,4
+origin_hub,str,0,0.0,12
+destination_hub,str,0,0.0,12
+delivery_note,str,2254,1.13,7
